@@ -1,0 +1,19 @@
+{
+  "name": "apache-kafka",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start" : "tsc -b && node dist/index.js",
+    "producer" : "tsc -b && node dist/producer.js",
+    "producer-user" : "tsc -b && node dist/producer-user.js",
+    "consumer" : "tsc -b && node dist/consumer.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}
